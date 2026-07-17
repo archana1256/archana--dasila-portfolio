@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Archana Dasila — Computer Science Engineer</title>
+<meta name="description" content="Portfolio of Archana Dasila — CSE student building secure, intelligent systems.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<!--
+  ============================================================
+  HOW TO EDIT THIS SITE (read me first)
+  ============================================================
+  1) TEXT CONTENT: search for "EDIT:" comments — every editable
+     block of real content (name, projects, skills, contact info)
+     is marked that way, top to bottom, in the <body>.
+  2) COLORS: all colors live in the :root{ ... } block right below
+     this comment, as CSS variables (--ink, --cyan, --amber, etc).
+     Change a value there and it updates everywhere.
+  3) FONTS: three Google Fonts are loaded above — Space Grotesk
+     (headings), IBM Plex Mono (labels/tags/terminal text) and
+     Inter (body paragraphs). Swap the <link> above + the
+     font-family values in :root to change them.
+  4) SECTIONS: each <section id="..."> is a self-contained block
+     (about, skills, projects, education, certs, achievements,
+     contact) — safe to reorder, duplicate, or delete.
+  5) 3D / MOTION: the tilt effect on cards, the rotating shield,
+     and the particle network are all in the <script> at the
+     bottom, each wrapped in its own clearly labeled function.
+  ============================================================
+-->
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ambient fixed background: mesh gradient + faint grid + particle canvas (hero only) -->
+<div class="bg-fixed">
+  <div class="bg-mesh" id="bgMesh"></div>
+  <div class="bg-grid"></div>
+  <canvas id="particleCanvas"></canvas>
+</div>
+
+<header>
+  <nav>
+    <!-- EDIT: your name / brand text -->
+    <div class="brand"><span class="dot"></span> ARCHANA.DASILA <span style="color:var(--muted-2)">// dev</span></div>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    <div class="navlinks" id="navLinks">
+      <a href="#about">about</a>
+      <a href="#skills">skills</a>
+      <a href="#projects">projects</a>
+      <a href="#education">education</a>
+      <a href="#certs">certs</a>
+      <a href="#achievements">achievements</a>
+      <a href="#contact" class="cta">contact</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <!-- EDIT: availability status -->
+        <span class="eyebrow">● available for internships &amp; SDE roles</span>
+        <h1 id="heroName">ARCHANA DASILA<span class="cursor">_</span></h1>
+        <div class="role">Computer Science Engineering Student · Building Secure Systems</div>
+        <!-- EDIT: hero tagline -->
+        <p class="lede">B.Tech CSE student who ships full-stack and computer-vision projects — from an encrypted file-sharing platform to a real-time online voting system. Trained in AI, AWS, and cybersecurity; equally at home on the football pitch as national-level player.</p>
+        <div class="hero-ctas">
+          <a href="#projects" class="btn btn-primary">View Projects →</a>
+          <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+        </div>
+      </div>
+
+      <div class="tilt-stage" style="position:relative;">
+        <!-- floating rotating 3D shield glyph -->
+        <div class="shield-float">
+          <div class="shield-3d">
+            <div class="shield-face front">🛡️</div>
+            <div class="shield-face back">🔒</div>
+          </div>
+        </div>
+
+        <div class="terminal" id="tiltCard">
+          <div class="terminal-bar">
+            <span></span><span></span><span></span>
+            <span class="name">whoami.sh</span>
+          </div>
+          <!-- EDIT: quick-facts terminal panel -->
+          <div class="terminal-body">
+            <div class="ln"><span class="k">$ location</span><span class="v">Pithoragarh, Uttarakhand, IN</span></div>
+            <div class="ln"><span class="k">$ university</span><span class="v">Graphic Era Hill University</span></div>
+            <div class="ln"><span class="k">$ program</span><span class="v cyan">B.Tech CSE · 2024–2028</span></div>
+            <div class="rule"></div>
+            <div class="ln"><span class="k">$ languages</span><span class="v amber">Java · Python · C++ · C</span></div>
+            <div class="ln"><span class="k">$ focus</span><span class="v">Security · AI/ML · IoT</span></div>
+            <div class="rule"></div>
+            <div class="ln"><span class="k">$ off_duty</span><span class="v">National-level football (U-17)</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section id="about">
+    <div class="wrap">
+      <div class="about-grid reveal">
+        <div>
+          <span class="tag-label">01 — About</span>
+          <h2>I like building things that have to be correct.</h2>
+          <!-- EDIT: about paragraphs -->
+          <p style="margin-top:20px;">I'm a <strong>Computer Science Engineering</strong> student at Graphic Era Hill University, with hands-on experience across <strong>full-stack development</strong>, <strong>computer vision</strong>, and <strong>applied cryptography</strong>. Most of my projects share a theme — systems where trust matters: a voting platform that has to verify every voter once, a file-sharing tool that has to stay unreadable in transit, sensors that have to report the truth about a bin's fill level.</p>
+          <p>Alongside coursework, I've trained in <strong>AI, AWS cloud infrastructure, and cybersecurity</strong> through workshops and simulations, and I compete in hackathons and coding competitions whenever I can. Off the keyboard, I've represented my state and country in football at the national and international level — which taught me most of what I know about discipline under pressure.</p>
+        </div>
+        <div class="stat-panel">
+          <div class="stat-row"><span class="label">PROJECTS SHIPPED</span><span class="value">5</span></div>
+          <div class="stat-row"><span class="label">CORE LANGUAGES</span><span class="value">Java · Python · C++</span></div>
+          <div class="stat-row"><span class="label">DOMAINS</span><span class="value">Security · AI/ML · IoT</span></div>
+          <div class="stat-row"><span class="label">CERTIFICATIONS</span><span class="value">4+</span></div>
+          <div class="stat-row"><span class="label">NATIONAL SPORTS</span><span class="value">Football, U-17</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SKILLS ================= -->
+  <section id="skills">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tag-label">02 — Skills</span>
+        <h2>Technical toolkit</h2>
+        <p>Languages, frameworks, and tools I use to take a project from idea to something that runs.</p>
+      </div>
+      <!-- EDIT: skills — add/remove <span class="tag"> items freely -->
+      <div class="skills-grid reveal" id="skillsGrid">
+        <div class="skill-card tilt-el">
+          <h4>LANGUAGES</h4>
+          <div class="taglist"><span class="tag">C</span><span class="tag">C++</span><span class="tag">Java</span><span class="tag">Python</span></div>
+        </div>
+        <div class="skill-card tilt-el">
+          <h4>WEB &amp; DATABASE</h4>
+          <div class="taglist"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">MySQL</span><span class="tag">JSP / Servlets</span></div>
+        </div>
+        <div class="skill-card tilt-el">
+          <h4>AI / ML / CV</h4>
+          <div class="taglist"><span class="tag">OpenCV</span><span class="tag">scikit-learn</span><span class="tag">sentence-transformers</span><span class="tag">Tesseract OCR</span><span class="tag">pandas</span><span class="tag">NumPy</span></div>
+        </div>
+        <div class="skill-card tilt-el">
+          <h4>SECURITY</h4>
+          <div class="taglist"><span class="tag">AES-GCM</span><span class="tag">Cryptography</span><span class="tag">Secure Key Mgmt</span><span class="tag">Hashing</span></div>
+        </div>
+        <div class="skill-card tilt-el">
+          <h4>TOOLS &amp; PLATFORMS</h4>
+          <div class="taglist"><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">VS Code</span><span class="tag">AWS EC2 / Inferentia</span><span class="tag">Firebase</span><span class="tag">Arduino IDE</span></div>
+        </div>
+        <div class="skill-card tilt-el">
+          <h4>CORE SUBJECTS</h4>
+          <div class="taglist"><span class="tag">Data Structures &amp; Algorithms</span><span class="tag">DBMS</span><span class="tag">OOP</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROJECTS ================= -->
+  <section id="projects">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tag-label">03 — Projects</span>
+        <h2>Things I've built</h2>
+        <p>Five projects spanning secure voting infrastructure, applied cryptography, IoT, computer vision, and NLP.</p>
+      </div>
+
+      <!-- EDIT: project cards — duplicate a whole <div class="project"> block to add more -->
+      <div class="project reveal tilt-el" style="--proj-color:#5eead4;">
+        <div class="project-top">
+          <div><h3>VoteSecure — Online Voting System</h3></div>
+          <span class="domain">Security · Full-Stack</span>
+        </div>
+        <p class="desc">A full-stack, secure online voting platform built to replace manual, error-prone election processes with a verifiable digital one.</p>
+        <ul>
+          <li>Aadhaar-based registration with hashed storage, Voter ID login, and age verification before a ballot can be cast.</li>
+          <li>Single-vote enforcement to prevent duplicate or fraudulent voting.</li>
+          <li>Real-time vote counting and automatic result generation, cutting manual election-management effort significantly.</li>
+        </ul>
+        <div class="taglist"><span class="tag">Java</span><span class="tag">JSP</span><span class="tag">Servlets</span><span class="tag">MySQL</span><span class="tag">Tomcat</span></div>
+      </div>
+
+      <div class="project reveal tilt-el" style="--proj-color:#f2b85c;">
+        <div class="project-top">
+          <div><h3>CipherShare — Secure File Transfer System</h3></div>
+          <span class="domain">Security · Cryptography</span>
+        </div>
+        <p class="desc">A secure file-sharing application where every uploaded file is encrypted before storage or transfer, so it stays confidential even if intercepted.</p>
+        <ul>
+          <li>Every file passes through an AES-GCM encryption step before it's stored or sent, and only decrypts with the correct key.</li>
+          <li>Clean upload → encrypt → store/transfer → authorize → decrypt → download workflow.</li>
+          <li>Designed with future upgrades in mind: one-time download links, expiring URLs, and biometric authentication for decryption.</li>
+        </ul>
+        <div class="taglist"><span class="tag">Python</span><span class="tag">Flask</span><span class="tag">cryptography (AES-GCM)</span><span class="tag">Pillow</span><span class="tag">HTML/CSS/JS</span></div>
+      </div>
+
+      <div class="project reveal tilt-el" style="--proj-color:#8b9dfc;">
+        <div class="project-top">
+          <div><h3>Smart Waste Management System</h3></div>
+          <span class="domain">IoT · Smart Cities</span>
+        </div>
+        <p class="desc">A sensor-driven system that reports bin fill levels in real time, so collection happens only when it's actually needed instead of on a fixed schedule.</p>
+        <ul>
+          <li>Ultrasonic sensors on each bin feed fill-level data to a microcontroller (Arduino / NodeMCU).</li>
+          <li>Data streams to a central dashboard; crossing a fill threshold (e.g. 80%) triggers an automatic alert to the collection team.</li>
+          <li>Cuts unnecessary truck runs to near-empty bins and reduces fuel and manpower waste.</li>
+        </ul>
+        <div class="taglist"><span class="tag">Arduino / NodeMCU</span><span class="tag">Embedded C/C++</span><span class="tag">Firebase</span><span class="tag">HTML/CSS/JS</span></div>
+      </div>
+
+      <div class="project reveal tilt-el" style="--proj-color:#f27c6a;">
+        <div class="project-top">
+          <div><h3>Dynamic Traffic Optimization using OpenCV</h3></div>
+          <span class="domain">Computer Vision</span>
+        </div>
+        <p class="desc">A smart traffic system that watches the road, not the clock — adjusting signal timing based on how much traffic is actually there.</p>
+        <ul>
+          <li>Real-time vehicle detection and density analysis from live video feeds.</li>
+          <li>Dynamically adjusts signal timing per lane instead of relying on fixed cycles.</li>
+        </ul>
+        <div class="taglist"><span class="tag">Python</span><span class="tag">OpenCV</span></div>
+      </div>
+
+      <div class="project reveal tilt-el" style="--proj-color:#c084fc;">
+        <div class="project-top">
+          <div><h3>College PYQ Analysis System</h3></div>
+          <span class="domain">NLP · OCR</span>
+        </div>
+        <p class="desc">A pipeline that turns scanned previous-year question papers into structured, searchable, de-duplicated question banks.</p>
+        <ul>
+          <li>Extracts text from scanned papers using pdf2image and Tesseract OCR, then cleans and parses questions with regex.</li>
+          <li>Uses sentence-transformer embeddings (all-MiniLM-L6-v2) and cosine similarity to detect semantically repeated questions across papers.</li>
+          <li>Automatically tags each question by subject, semester, and year.</li>
+        </ul>
+        <div class="taglist"><span class="tag">Python</span><span class="tag">OCR (Tesseract)</span><span class="tag">NLP</span><span class="tag">Embeddings</span><span class="tag">scikit-learn</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EDUCATION ================= -->
+  <section id="education">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tag-label">04 — Education</span>
+        <h2>Academic path</h2>
+      </div>
+      <!-- EDIT: education timeline -->
+      <div class="timeline reveal">
+        <div class="tl-item">
+          <div class="period">Aug 2024 – Jul 2028</div>
+          <h4>B.Tech, Computer Science Engineering</h4>
+          <div class="org">Graphic Era Hill University, Bhimtal</div>
+        </div>
+        <div class="tl-item">
+          <div class="period">Apr 2023 – Mar 2024</div>
+          <h4>Intermediate (12th)</h4>
+          <div class="org">PM SHRI Jawahar Navodaya Vidyalaya, Pithoragarh</div>
+        </div>
+        <div class="tl-item">
+          <div class="period">Apr 2021 – Mar 2022</div>
+          <h4>High School (10th)</h4>
+          <div class="org">PM SHRI Jawahar Navodaya Vidyalaya, Pithoragarh</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CERTIFICATIONS ================= -->
+  <section id="certs">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tag-label">05 — Certifications &amp; Training</span>
+        <h2>Continued learning</h2>
+      </div>
+      <!-- EDIT: certifications list -->
+      <div class="cert-list reveal">
+        <div class="cert-item"><span class="mark">✓</span><div class="body"><b>Cyber Job Simulation</b><span>Deloitte, via Forage — Jul 2025</span></div></div>
+        <div class="cert-item"><span class="mark">✓</span><div class="body"><b>Introduction to Artificial Intelligence</b><span>Certificate No. 10325746 — Jun 2026</span></div></div>
+        <div class="cert-item"><span class="mark">✓</span><div class="body"><b>AWS Inferentia / EC2 Inf1</b><span>Certificate No. 10299697 — Jun 2026</span></div></div>
+        <div class="cert-item"><span class="mark">✓</span><div class="body"><b>NCC 'B' Certificate (BEE Grade) &amp; 'C' Certificate</b><span>80 UK BN NCC, Pithoragarh — Ministry of Defence, Govt. of India — 2024</span></div></div>
+        <div class="cert-item"><span class="mark">✓</span><div class="body"><b>Software Development &amp; Securities Market Workshops</b><span>Career Fest — COMET'26, IIT Roorkee</span></div></div>
+        <div class="cert-item"><span class="mark">✓</span><div class="body"><b>"Build For India"</b><span>We Code Club, GEHU — Aug 2025</span></div></div>
+        <div class="cert-item"><span class="mark">✓</span><div class="body"><b>Cognitive Intelligence Test 9.0</b><span>ISTE, NIT Durgapur</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ACHIEVEMENTS ================= -->
+  <section id="achievements">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tag-label">06 — Achievements</span>
+        <h2>Beyond the keyboard</h2>
+        <p>Competing at the national level taught me the same discipline I bring to shipping code.</p>
+      </div>
+      <!-- EDIT: achievements -->
+      <div class="ach-grid reveal">
+        <div class="ach-card tilt-el"><div class="icon">🏆</div><h4>National-Level Football Player</h4><p>67th National School Games 2023–24 (Girls U-17), Saran, Bihar — School Games Federation of India.</p></div>
+        <div class="ach-card tilt-el"><div class="icon">🌍</div><h4>International Tournament</h4><p>62nd Subroto Cup International Football Tournament 2023 (Junior Girls U-17), New Delhi / Bengaluru.</p></div>
+        <div class="ach-card tilt-el"><div class="icon">💻</div><h4>Hackathons &amp; Competitions</h4><p>Active participant in hackathons, coding competitions, and technical project development.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact-wrap reveal">
+        <h2>Let's build something secure.</h2>
+        <p>Open to internships, SDE roles, and interesting collaborations. Reach out — I usually reply within a day.</p>
+        <!-- EDIT: contact links -->
+        <div class="contact-cards">
+          <a class="contact-card" href="mailto:archanadasila10@gmail.com">
+            <span class="ic">✉️</span><span><span class="lbl">EMAIL</span><span class="val">archanadasila10@gmail.com</span></span>
+          </a>
+          <a class="contact-card" href="tel:+919870940846">
+            <span class="ic">📞</span><span><span class="lbl">PHONE</span><span class="val">+91 98709 40846</span></span>
+          </a>
+          <div class="contact-card" style="cursor:default;">
+            <span class="ic">📍</span><span><span class="lbl">LOCATION</span><span class="val">Pithoragarh, Uttarakhand, IN</span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><p>© 2026 Archana Dasila — built with HTML, CSS &amp; JS</p></footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
