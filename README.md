@@ -1,93 +1,69 @@
 # Archana Dasila — Portfolio Website
 
-A personal portfolio site showcasing my projects, skills, and background as a Computer Science Engineering student — built from scratch with vanilla HTML, CSS, and JavaScript (no frameworks, no build step).
+This is my personal portfolio, built to showcase who I am as a Computer
+Science Engineering student — my projects, my skills, and a bit about my
+background. I built it entirely from scratch with plain HTML, CSS, and
+JavaScript, no frameworks and no build step, mostly because I wanted full
+control over how it looked and moved, and because I enjoy writing raw CSS
+and JS more than wiring up a framework for a single-page site.
 
-**[Live Demo](#)** ← replace with your deployed link once published (see [Deployment](#deployment) below)
-
-![Made with HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![Made with CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![Made with JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-
----
-
-## Tech Stack
-
-| Layer | Technology | Why |
-|---|---|---|
-| Structure | **HTML5** | Semantic sections (`<header>`, `<main>`, `<section>`, `<footer>`) for accessibility and clean markup |
-| Styling | **CSS3** (Custom Properties, Grid, Flexbox, 3D Transforms) | No CSS framework — hand-written design system using CSS variables for theming, CSS Grid/Flexbox for layout, and native 3D transforms (`perspective`, `rotateX/Y`, `translateZ`) for the tilt effects |
-| Interactivity | **Vanilla JavaScript (ES6+)** | No jQuery, no libraries. Uses the native `IntersectionObserver` API for scroll-reveal animations, the `Canvas API` for the animated particle network, and pointer-tracking math for the 3D tilt-on-hover effect |
-| Typography | **Google Fonts** — Space Grotesk, IBM Plex Mono, Inter | Loaded via CDN link, no local font files needed |
-| Hosting | Static site — deployable on **GitHub Pages**, Netlify, or Vercel | No backend/server required |
-
-### Key features implemented
-- Fully responsive layout (mobile nav, fluid grid breakpoints)
-- Custom 3D tilt-on-hover for cards, using pointer position → CSS `rotateX`/`rotateY`
-- Canvas-based animated particle/network background in the hero section
-- Scroll-triggered reveal animations via `IntersectionObserver`
-- "Decrypt" text-reveal animation on the hero name (scrambled characters resolving into place)
-- Respects `prefers-reduced-motion` for accessibility
-- Zero dependencies — no `npm install`, no build tooling required
+**[Live Demo](https://archanadasila.github.io/archana-portfolio/)**
 
 ---
 
-## Project Structure
+## What it's built with
 
-```
+Nothing fancy on purpose — I wanted this to be a site I could open and
+understand line by line, not a pile of dependencies.
+
+- **HTML5** for the structure, using proper semantic tags (`header`,
+  `main`, `section`, `footer`) instead of generic `div` soup — partly for
+  accessibility, partly because it just keeps the markup easier to read.
+- **CSS3** for all the styling — no framework, hand-written using CSS
+  custom properties for theming, Grid and Flexbox for layout, and real
+  3D transforms (`perspective`, `rotateX/Y`, `translateZ`) for the
+  tilt-on-hover effect on the cards.
+- **Vanilla JavaScript (ES6+)** for everything interactive — no jQuery,
+  no UI libraries. The scroll-reveal animations use the native
+  `IntersectionObserver` API, the animated background in the hero section
+  is drawn with the `Canvas API`, and the tilt effect is just pointer
+  position math mapped onto CSS transforms.
+- **Google Fonts** (Space Grotesk, IBM Plex Mono, Inter) loaded via CDN —
+  no font files to manage.
+- It's a static site, so it can sit on GitHub Pages, Netlify, or Vercel —
+  no backend, no server needed.
+
+A few things I'm actually proud of in here:
+
+- The tilt-on-hover cards — tracking pointer position and mapping it to
+  `rotateX`/`rotateY` in real time
+- A canvas-based particle network animating in the background of the hero
+- The "decrypt" effect on my name in the hero section — characters
+  scramble and resolve into place on load
+- Scroll-triggered reveals as you move down the page
+- It respects `prefers-reduced-motion`, so the animations back off for
+  anyone who's asked their system to reduce motion
+- Genuinely zero dependencies — no `npm install`, nothing to build
+
+---
+
+## How it's organized
+
+\```
 archana-portfolio/
-├── index.html          # Page structure & content (all sections)
+├── index.html          all the page structure and content
 ├── css/
-│   └── style.css       # All styling — design tokens (colors/type) at the top
+│   └── style.css       all the styling, with the color/type variables at the top
 ├── js/
-│   └── script.js       # All interactivity (nav, tilt effect, particles, animations)
+│   └── script.js       all the interactivity - nav, tilt effect, particles, animations
 └── README.md
-```
+\```
 
 ---
 
-## Running Locally
-
-No installation or build step needed — it's a static site.
-
-```bash
-git clone https://github.com/<your-username>/archana-portfolio.git
-cd archana-portfolio
-```
-
-Then either:
-- Double-click `index.html` to open it directly in your browser, **or**
-- Serve it locally (recommended, avoids any file:// path quirks):
-  ```bash
-  python3 -m http.server 8000
-  # then open http://localhost:8000
-  ```
-
----
-
-## Deployment
-
-This repo is ready to deploy on **GitHub Pages** for free:
-
-1. Push this repo to GitHub.
-2. Go to **Settings → Pages** in your repository.
-3. Under "Build and deployment", set **Source** to `Deploy from a branch`.
-4. Choose the `main` branch and `/ (root)` folder, then **Save**.
-5. Your site will be live in a minute or two at:
-   `https://<your-username>.github.io/<repo-name>/`
-
----
-
-## Customizing
-
-- **Content:** every editable block in `index.html` is marked with an `<!-- EDIT: ... -->` comment.
-- **Colors:** all defined once as CSS custom properties at the top of `css/style.css` (`--ink`, `--cyan`, `--amber`, etc.) — change a value there and it updates site-wide.
-- **Fonts:** swap the Google Fonts `<link>` in `index.html`'s `<head>` and update the `font-family` values in `css/style.css`.
-
----
-
-## Author
+## About me
 
 **Archana Dasila**
-Computer Science Engineering Student, Graphic Era Hill University
-📧 archanadasila10@gmail.com
-📍 Pithoragarh, Uttarakhand, India
+Computer Science Engineering student at Graphic Era Hill University
+archanadasila10@gmail.com
+Pithoragarh, Uttarakhand, India
